@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/dagim-hg/Leetcode_solution/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/dagim-hg/Leetcode_solution/tree/master/0202-happy-number) |
+| [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 ## Math
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/dagim-hg/Leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0412-fizz-buzz](https://github.com/dagim-hg/Leetcode_solution/tree/master/0412-fizz-buzz) |
+| [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 ## Simulation
 |  |
 | ------- |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/dagim-hg/Leetcode_solution/tree/master/0036-valid-sudoku) |
+| [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 ## Matrix
 |  |
 | ------- |
@@ -54,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/dagim-hg/Leetcode_solution/tree/master/0021-merge-two-sorted-lists) |
+## Sorting
+|  |
+| ------- |
+| [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 <!---LeetCode Topics End-->
