@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/dagim-hg/Leetcode_solution/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/dagim-hg/Leetcode_solution/tree/master/0202-happy-number) |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 ## Math
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/dagim-hg/Leetcode_solution/tree/master/0036-valid-sudoku) |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
 ## Matrix
 |  |
@@ -60,5 +62,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
 | [2418-sort-the-people](https://github.com/dagim-hg/Leetcode_solution/tree/master/2418-sort-the-people) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
