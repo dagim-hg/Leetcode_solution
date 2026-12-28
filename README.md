@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/dagim-hg/Leetcode_solution/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/dagim-hg/Leetcode_solution/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/dagim-hg/Leetcode_solution/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/dagim-hg/Leetcode_solution/tree/master/0412-fizz-buzz) |
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/dagim-hg/Leetcode_solution/tree/master/1122-relative-sort-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/dagim-hg/Leetcode_solution/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
